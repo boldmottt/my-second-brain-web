@@ -27,4 +27,4 @@ title: "My Second Brain"
 
 ---
 
-> Last updated: 2026-04-30
+> Last updated: 2026-04-30 | 🚀 배포 준비 완료!
